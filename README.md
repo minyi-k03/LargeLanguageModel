@@ -32,7 +32,7 @@ flowchart LR
 
 | 실습 | 무엇을 했나 | 결과 |
 |---|---|---|
-| [특허 분류 Prompt-Tuning](./Llama-Model%28PBL%29/Llama-3.1/Patent_Categories_Classification_Prompt-Tuning) | Llama-3.1-8B 오분류를 카테고리별로 분석하고, 제약·정의를 넣은 프롬프트로 재설계 (가중치 업데이트 없음) | 정확도 **42.68% → 70.09%** |
+| [특허 분류 Prompt-Tuning](./Llama-Model%28PBL%29/Llama-3.1/Patent_Categories_Classification_Prompt-Tuning) | Llama-3.1-8B 오분류를 카테고리별로 분석하고 제약·정의를 넣은 프롬프트로 재설계 (가중치 업데이트 없음) | 정확도 **42.68% → 70.09%** |
 | [Llama-3.1 T4 구동](./Llama-Model%28PBL%29/Llama-3.1) | A100 기준 실습을 무료 Colab T4로 옮기며 NF4 4-bit 양자화 적용 | VRAM **약 16GB → 5.5GB** |
 | [ChartQA (Vision 11B)](./Llama-Model%28PBL%29/Llama-3.2/Vision_ChartQA_Test) | Llama-3.2-11B-Vision을 4-bit로 T4에서 구동, 영어·한국어 질문 비교 | 영어 **80%** · 한국어 **50%** (10문항) |
 | [Korean HellaSwag](./Llama-Model%28PBL%29/Llama-3.2/Hellaswag_test) | SLM 3종과 GPT-4o-mini 제로샷 비교 | GPT-4o-mini 9/10 · Llama-3.1-8B 7/10 · Gemma-2-2B 6/10 |
